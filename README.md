@@ -1,43 +1,42 @@
-# Personal Portfolio Website
+# Rin — Cyber Dark Portfolio
 
-> **Project type:** Frontend / learning project  
-> **Repository:** [rinnz7o7.github.io](https://github.com/rinnz7o7/rinnz7o7.github.io)
+A responsive, dark-themed personal portfolio for a Computer Science student exploring cybersecurity and software development.
 
-## Overview
-A personal portfolio site presenting projects, skills and background.
+## Highlights
+- Dark navy + cyan visual theme with terminal-inspired hero
+- About, Skills, Projects, Learning Journey and Contact sections
+- Mobile-friendly responsive layout
+- Accessible semantic HTML and visible keyboard focus states
+- No build system, dependencies, tracking scripts, or backend required
+- Project cards link to actual GitHub repositories
 
-## Technologies
-HTML, CSS, JavaScript and frontend libraries.
+## Preview locally
+Open `index.html` in a browser. Alternatively run:
 
-## What this project demonstrates
-About, skills, services and project sections.
+```bash
+python3 -m http.server 8000
+```
 
-This repository documents an earlier web development exercise and demonstrates frontend layout, styling, and page structure. It should not be interpreted as evidence of a production deployment or implemented backend features.
+Then visit `http://localhost:8000`.
 
-## View locally
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/rinnz7o7/rinnz7o7.github.io.git
-   cd rinnz7o7.github.io
-   ```
-2. Open `index.html` in a browser.
-3. If styling or scripts require local serving, use a local static web server. Dependencies or external assets may require an internet connection.
+## Publish with GitHub Pages
+This repository is named `rinnz7o7.github.io`, so the intended live URL is:
+https://rinnz7o7.github.io/
 
-## Repository notes
-Portfolio content reflects the version in this repository; verify contact links and claims before relying on them.
+1. Review the redesign in the `redesign/cyber-dark-portfolio` branch.
+2. Merge the pull request into `main` when ready.
+3. Under **Settings → Pages**, configure **Deploy from a branch**, branch **main**, folder **/(root)** if not already configured.
+4. Wait for deployment, then open the URL above.
+
+**Important:** The previous site remains on `main` until the pull request is merged. The old version remains available in Git history.
+
+## Content
+The website uses only information represented in the public GitHub profile and existing repositories. Certifications and employment claims have intentionally not been invented. Review public profile details before publishing.
 
 ## 日本語
-### 概要
-このリポジトリは、Webサイトの画面構成やデザインを学ぶために制作したフロントエンドの練習作品です。
+サイバーセキュリティとソフトウェア開発を学ぶ学生のためのポートフォリオサイトです。HTML・CSS・少量のJavaScriptで作成し、スマートフォンにも対応しています。
 
-### 使用技術
-HTML, CSS, JavaScript and frontend libraries。
+公開するには、プルリクエストを`main`にマージし、GitHub Pagesの設定で`main`ブランチのルートを選択してください。
 
-### 学習内容
-ページのレイアウト、スタイルの調整、コンテンツの配置などを実践しました。制作当時の学習成果を記録する目的で公開しています。
-
-### 注意事項
-一部にサンプル文章やデモ用コンテンツが含まれる場合があります。実際の商用サービスやバックエンド機能を提供するものではありません。
-
----
-**Author:** [rinnz7o7](https://github.com/rinnz7o7)
+## Security
+This is a static site. Do not add credentials, private contact information, internal network logs, or unredacted security lab artifacts to the repository.
